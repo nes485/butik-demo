@@ -1,0 +1,23 @@
+[
+  {
+    "id": "aurora-ring",
+    "name": "Aurora İnce Altın Yüzük",
+    "price": 1000,
+    "description": "İnce form, mat altın dokusu ve günlük kullanıma uygun minimal tasarım.",
+    "image": "/images/aurora-ring.svg"
+  },
+  {
+    "id": "lune-necklace",
+    "name": "Lune İnci Kolye",
+    "price": 1290,
+    "description": "Krem tonlarında inci detayı, lila yansımalar ve zarif bir çizgi.",
+    "image": "/images/lune-necklace.svg"
+  },
+  {
+    "id": "solstice-bracelet",
+    "name": "Solstice Bileklik",
+    "price": 740,
+    "description": "Altın sarısı dokunuşlarla tamamlanan sade bileklik; tek başına ya da katmanlı.",
+    "image": "/images/solstice-bracelet.svg"
+  }
+]
